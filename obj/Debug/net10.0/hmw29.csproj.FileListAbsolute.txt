@@ -1,0 +1,14 @@
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\bin\Debug\net10.0\hmw29.exe
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\bin\Debug\net10.0\hmw29.deps.json
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\bin\Debug\net10.0\hmw29.runtimeconfig.json
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\bin\Debug\net10.0\hmw29.dll
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\bin\Debug\net10.0\hmw29.pdb
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.AssemblyInfoInputs.cache
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.AssemblyInfo.cs
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.csproj.CoreCompileInputs.cache
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.dll
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\refint\hmw29.dll
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.pdb
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\hmw29.genruntimeconfig.cache
+C:\Users\najdy\Desktop\IT STEP\C#\Homeworks\hmw29\hmw29\obj\Debug\net10.0\ref\hmw29.dll
